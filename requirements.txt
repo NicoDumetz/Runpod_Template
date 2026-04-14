@@ -1,0 +1,9 @@
+tqdm
+opencv-python-headless
+albumentations
+timm
+nnunetv2
+einops
+pandas
+matplotlib
+scikit-learn
