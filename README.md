@@ -42,8 +42,17 @@ docker push your-registry/your-image:tag
 
 1. Build et push l'image vers un registry accessible par Runpod.
 2. Cree un template Runpod avec cette image Docker.
-3. Lance un pod depuis le template.
-4. Travaille dans `/workspace`.
+3. Dans les ports exposes du template, active le port TCP `22` pour SSH.
+4. Ajoute une variable d'environnement `PUBLIC_KEY` avec ta cle SSH publique.
+   Exemple :
+
+   ```text
+   PUBLIC_KEY=ssh-ed25519 AAAA... ton-email@example.com
+   ```
+
+5. Lance un pod depuis le template.
+6. Connecte-toi en SSH avec les informations donnees par Runpod.
+7. Travaille dans `/workspace`.
 
 ## Modifier les dependances
 

@@ -7,3 +7,9 @@ einops
 pandas
 matplotlib
 scikit-learn
+nibabel
+SimpleITK
+numpy
+scipy
+scikit-image
+huggingface_hub
